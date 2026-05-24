@@ -1,0 +1,86 @@
+<!DOCTYPE html
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio | Pathline Level I</title>
+  <link rel="stylesheet" href="../css-folder/style.css">
+</head>
+<body>
+
+  <!-- Header & Multi-Level Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo">Dev<span>Engine</span></a>
+      
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <!-- Multi-Level Dropdown Item -->
+          <li class="dropdown">
+            <a href="#services" class="dropdown-toggle">Specialties <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#software">Software Engineering</a></li>
+              <li><a href="#data">Data Engineering</a></li>
+              <li class="nested-dropdown">
+                <a href="#architecture" class="dropdown-toggle">Architecture <span>►</span></a>
+                <ul class="nested-menu">
+                  <li><a href="#pipelines">Data Pipelines</a></li>
+                  <li><a href="#backend">Backend Systems</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Toggle Button -->
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon" style="display: none;">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with CSS Animation -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <h1 class="fade-in">Building Scalable Solutions</h1>
+      <p class="fade-in-delayed">Specializing in robust software architectures and clean, data-driven systems.</p>
+      <a href="#contact" class="btn fade-in-delayed">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- Form Validation Section -->
+  <section id="contact" class="contact-section">
+    <h2>Let's Connect</h2>
+    <p>Drop a message to collaborate on modern engineering projects.</p>
+    
+    <form id="portfolio-form" class="contact-form" novalidate>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <span class="error-msg" id="name-error">Name is required.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="username@example.com" required>
+        <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        <span class="error-msg" id="message-error">Message cannot be empty.</span>
+      </div>
+
+      <button type="submit" class="btn submit-btn">Send Message</button>
+      <div id="form-success" class="success-toast">✨ Message sent successfully!</div>
+    </form>
+  </section>
+
+  <script src="../js-folder/app.js"></script>
+</body>
+</html>
